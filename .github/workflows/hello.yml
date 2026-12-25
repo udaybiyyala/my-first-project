@@ -10,11 +10,11 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: List Repository Files
+        run: ls -l
+
       - name: Print Hello Message
-        run: echo "Hello Uday! GitHub Actions is working"
-
-      - name: Check Date
-        run: date
-
-      - name: Check Linux Version
-        run: uname -a
+        run: echo "Hello Uday! Checkout is working"
