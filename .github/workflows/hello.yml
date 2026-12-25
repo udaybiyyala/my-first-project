@@ -1,4 +1,4 @@
-name: My First GitHub Actions
+name: Python CI Pipeline
 
 on:
   push:
@@ -6,15 +6,17 @@ on:
       - main
 
 jobs:
-  hello:
+  python-test:
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
 
-      - name: List Repository Files
-        run: ls -l
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
 
-      - name: Print Hello Message
-        run: echo "Hello Uday! Checkout is working"
+      - name: Run Python Application
+        run: python app.py
