@@ -1,1 +1,1 @@
-this is MAIN branch content
+Resolved: content from MAIN and DEV branches
