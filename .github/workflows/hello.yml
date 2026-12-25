@@ -1,0 +1,20 @@
+name: My First GitHub Actions
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print Hello Message
+        run: echo "Hello Uday! GitHub Actions is working"
+
+      - name: Check Date
+        run: date
+
+      - name: Check Linux Version
+        run: uname -a
